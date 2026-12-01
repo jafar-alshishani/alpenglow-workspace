@@ -3,6 +3,13 @@
 
 All notable changes to Alpenglow Workspace are documented here.
 
+## [1.4.0]
+
+- Rebuilt the backgrounds to match the Afterglow reference: the default theme uses a layered `#2E2E2E` editor, `#262626` sidebar and `#1E1E1E` bars.
+- **Alpenglow Workspace Dimmer** is darker again: `#292728` editor, `#211F20` sidebar and `#191718` bars.
+- Icons and toolbars are gray (`#A0A0A0`); orange `#CC7833` is kept for keywords, active tabs, focus and debug run controls.
+- Syntax colors in the default theme now follow the Afterglow palette.
+
 ## [1.2.0]
 
 - Extended the orange accent `#CC7833` to icons, toolbars, debug buttons, activity bar, input options, tabs and the light bulb.

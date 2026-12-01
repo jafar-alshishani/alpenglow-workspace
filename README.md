@@ -78,7 +78,7 @@ The extension contributes two color themes. Choose one from **Preferences: Color
 - **Alpenglow Workspace**: the standard warm charcoal theme with a `#2E2E2E` background.
 - **Alpenglow Workspace Dimmer**: a darker variant with a `#292728` background.
 
-Both themes use the orange accent `#DA6C4B` for focused inputs and form fields.
+Both themes use the orange accent `#CC7833` for focused inputs and form fields. Icons and toolbars are gray, with orange reserved for active and focused items.
 
 ## Palette
 
