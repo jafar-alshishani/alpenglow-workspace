@@ -3,6 +3,10 @@
 
 All notable changes to Alpenglow Workspace are documented here.
 
+## [1.4.2]
+
+- Tabs and tab groups use the editor background, so tab bars and editor share one surface.
+
 ## [1.4.1]
 
 - Sidebar, title bar, status bar and activity bar now use the same background as the editor, so the workbench is one flat surface.
